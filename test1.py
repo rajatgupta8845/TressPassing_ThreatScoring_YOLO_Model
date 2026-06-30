@@ -23,16 +23,7 @@ WEAPON_NEAR_PERSON_DISTANCE = 120
 
 
 def normalize_label(label):
-    """
-    Converts model labels into our project labels.
-
-    Final weapon labels allowed:
-    - knife
-    - gun
-    - stick
-
-    Umbrella is separate, not a weapon.
-    """
+  
 
     label = label.lower().strip()
     label = label.replace(" ", "_")
